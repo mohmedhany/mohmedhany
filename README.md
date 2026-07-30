@@ -108,16 +108,6 @@ me = Mohamed()
 ---
 
 ---
----
----
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=mohmedhany&theme=onedark&column=6&margin-w=12&no-frame=true" alt="Trophies" />
-  </a>
-</p>
-
----
 
 ## 🏅 Validated By
 
