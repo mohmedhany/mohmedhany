@@ -84,11 +84,6 @@ me = Mohamed()
 
 > 📌 **YouTube Downloader (ASP.NET Core MVC 8)** — Multi-platform downloads with auto-preview, background cleanup, 40 xUnit tests.
 
-### 🚀 AI-Powered Voice Tutoring Platforms
-*Integrate LLMs (Groq) with RAG document retrieval for interactive Socratic tutoring.*
-
-> 📌 **Omni-Study Voice Tutor** *(In Development)* — .NET 10 + Angular 19, Web Speech API, JWT + rate limiting.
-> ⏳ *Pending: session history export, admin dashboard, email notifications*
 
 ### 🚀 Desktop ERP Systems with Python
 *Develop full accounting cycles with headless testing, RTL Arabic UI, and clean desktop design.*
